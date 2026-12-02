@@ -1,4 +1,4 @@
-config_version = 14
+config_version = 20
 
 [audio]
 enable_overdrive = true
@@ -6,12 +6,13 @@ enable_sounds = true
 
 [bar.default]
 background_opacity = 0.74999998323619366
-center = [ "clock", "caffeine" ]
+center = [ "calendar", "clock", "caffeine" ]
 contact_shadow = true
 end = [
     "tray",
     "notifications",
     "clipboard",
+    "bar",
     "network",
     "bluetooth",
     "volume",
@@ -21,18 +22,34 @@ end = [
     "session"
 ]
 margin_ends = 0
-start = [ "workspaces", "sysmon", "media" ]
+start = [ "group:g1", "sysmon", "media" ]
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    enabled = true
+    fill = "surface_container"
+    id = "g1"
+    members = [ "workspaces", "special-workspaces" ]
+    opacity = 1.0
+    padding = 6.0
 
 [battery.device."/org/freedesktop/UPower/devices/mouse_dev_F5_54_74_9C_0E_65"]
 warning_threshold = 10
+
+[bluetooth]
+connection_notifications = false
 
 [brightness]
 enable_ddcutil = true
 
 [calendar]
 
-[control_center.calendar]
-show_events_card = false
+[control_center]
+hidden_tabs = [ "calendar" ]
+
+    [control_center.calendar]
+    show_events_card = false
 
 [idle]
 behavior_order = [ "screen-off", "lock", "lock-and-suspend" ]
@@ -76,13 +93,13 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1", 
     cx = 1024.0
     cy = 1029.0
     output = "HDMI-A-1"
-    placement_height = 0.0
-    placement_width = 0.0
+    placement_height = 1080.0
+    placement_width = 1920.0
     rotation = 0.0
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -109,7 +126,7 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1", 
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -140,8 +157,20 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1", 
         clock_style = "digital"
         shadow = false
 
+[notification]
+history_retention_hours = 1
+
+[plugin_settings."cwhirly/lunar-calendar"]
+week_start = "sunday"
+
+[plugin_settings."mdj2812/thunderbird-companion"]
+notify_new = true
+
+[plugins]
+enabled = [ "cwhirly/lunar-calendar", "jamesfeeder/special-workspaces" ]
+
 [shell]
-date_format = "%x,%A"
+date_format = "%x, %A"
 launch_apps_custom_command = "uwsm app -- $CMD"
 polkit_agent = true
 screen_time_enabled = true
@@ -200,6 +229,8 @@ telemetry_enabled = true
 
 [theme]
 builtin = "Tokyo-Night"
+source = "wallpaper"
+wallpaper_scheme = "m3-rainbow"
 
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "qt" ]
@@ -211,8 +242,12 @@ builtin = "Tokyo-Night"
         "obsidian",
         "vscode",
         "steam",
+        "fastfetch",
+        "obs",
+        "thunderbird",
         "hyprtoolkit",
         "papirus-icons",
+        "fzf",
         "yazi"
     ]
 
@@ -225,6 +260,9 @@ directory = "/usr/share/wallpapers/ScarletTree/contents/images_dark"
     [wallpaper.last]
     path = "/usr/share/wallpapers/ScarletTree/contents/images_dark/5120x2880.png"
 
+[widget.bar]
+type = "rylos/tailnet:bar"
+
 [widget.battery]
 hide_when_full = true
 hide_when_plugged = true
@@ -233,14 +271,19 @@ show_label = false
 [widget.brightness]
 show_label = false
 
-[widget.clock]
-anchor = true
+[widget.calendar]
+secondary = "none"
+show_glyph = false
+type = "cwhirly/lunar-calendar:calendar"
 
 [widget.media]
 hide_when_no_media = true
 
 [widget.notifications]
 hide_when_no_unread = true
+
+[widget.special-workspaces]
+type = "jamesfeeder/special-workspaces:special-workspaces"
 
 [widget.volume]
 show_label = false

@@ -95,6 +95,10 @@ hl.config({
 	xwayland = {
 		force_zero_scaling = true,
 	},
+	ecosystem = {
+		no_donation_nag = true,
+		no_update_news = true,
+	},
 })
 
 ----------------
@@ -185,7 +189,7 @@ hl.bind(mainMod .. " + X", hl.dsp.window.fullscreen({ mode = 1 }))
 
 hl.bind("Print", hl.dsp.exec_cmd(run .. "grimblast -f -n copysave area"))
 
-hl.bind("SHIFT + Print", hl.dsp.exec_cmd(run .. "grimblast -f -n edit area"))
+hl.bind("SHIFT + Print", hl.dsp.exec_cmd(run .. "grimblast -n edit area"))
 
 hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "left" }))
 
@@ -280,20 +284,6 @@ hl.window_rule({
 	},
 
 	float = true,
-})
-
-hl.window_rule({
-	name = "fix-wechat",
-
-	match = {
-		class = "wechat",
-		title = "negative:^(朋友圈|微信|设置|聊天文件|预览|图片和视频)\\W*",
-	},
-
-	no_blur = true,
-	no_shadow = true,
-	border_size = 0,
-	no_screen_share = true,
 })
 
 hl.window_rule({
