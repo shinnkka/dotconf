@@ -5,8 +5,8 @@ require("sub.desktop")
 ---------------------
 
 local terminal = "kitty"
-local fileManager = "thunar"
-local run = "uwsm-app -- "
+local fileManager = "luciole"
+local run = "uwsm app -- "
 local mainMod = "SUPER"
 -------------------
 ---- AUTOSTART ----
@@ -308,7 +308,6 @@ hl.window_rule({
 -------------------
 ---- LAYERRULE ----
 -------------------
-
 
 -- For Noctalia Color templates
 require("noctalia").apply_theme()
