@@ -6,7 +6,7 @@ require("sub.laptop")
 ---------------------
 
 local terminal = "kitty"
-local fileManager = "thunar"
+local fileManager = "luciole"
 local run = "uwsm app -- "
 local mainMod = "SUPER"
 -- local script = "~/.config/hypr/scripts/"
