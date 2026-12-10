@@ -3,4 +3,5 @@ export XCURSOR_THEME=Breeze
 export ELECTRON_OZONE_PLATFORM_HINT=auto
 export GRIMBLAST_EDITOR="swappy -f"
 export QT_QPA_PLATFORMTHEME=hyprqt6engine
+export QT_QUICK_CONTROLS_STYLE=org.kde.desktop
 export XDG_MENU_PREFIX=arch-
