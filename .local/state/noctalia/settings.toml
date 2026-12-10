@@ -5,7 +5,7 @@ enable_overdrive = true
 enable_sounds = true
 
 [bar.default]
-background_opacity = 0.74999998323619366
+background_opacity = 0.7499999832361937
 center = [ "calendar", "clock", "caffeine" ]
 contact_shadow = true
 end = [
@@ -118,7 +118,7 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1", 
     box_height = 196.0
     box_width = 810.0
     cx = 720.0
-    cy = 789.29998779296875
+    cy = 789.2999877929688
     output = "eDP-1"
     placement_height = 900.0
     placement_width = 1440.0
@@ -233,7 +233,7 @@ source = "wallpaper"
 wallpaper_scheme = "m3-rainbow"
 
     [theme.templates]
-    builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "qt" ]
+    builtin_ids = [ "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "qt" ]
     community_ids = [
         "opencode",
         "pywalfox",
