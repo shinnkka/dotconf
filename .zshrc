@@ -48,3 +48,4 @@ eval "$(zoxide init zsh)"
 
 export EDITOR=nvim
 export GIT_EDITOR=nvim
+export PATH="$HOME/.local/bin:$PATH"

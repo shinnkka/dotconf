@@ -281,41 +281,13 @@ hl.window_rule({
 })
 
 hl.window_rule({
-	name = "fix-wechat",
-
-	match = {
-		class = "wechat",
-		title = "negative:^(朋友圈|微信|设置|聊天文件|预览|图片和视频)\\W*",
-	},
-
-	no_blur = true,
-	no_shadow = true,
-	border_size = 0,
-	no_screen_share = true,
-})
-
-hl.window_rule({
-	name = "fix-wechat-send",
-
-	match = {
-		class = "wechat",
-		title = "^微信发送给$",
-	},
-
-	no_blur = true,
-	no_shadow = true,
-	border_size = 0,
-	no_screen_share = true,
-})
-
-hl.window_rule({
 	name = "no_opacity",
 
 	match = {
-		class = "firefox",
+		class = "^(firefox|mpv|vlc)$",
 	},
 
-	opacity = "1 override 1",
+	opacity = "override 1 override 1 override 1",
 })
 hl.window_rule({
 	name = "qbittorrent",

@@ -2,7 +2,7 @@
 contrast=4
 
 [General]
-ColorScheme=Noctalia
+ColorScheme=noctalia
 Name=noctalia
 
 [ColorEffects:Disabled]
@@ -37,7 +37,7 @@ ForegroundNegative=247,118,142
 ForegroundNeutral=158,206,106
 ForegroundNormal=192,202,245
 ForegroundPositive=158,206,106
-ForegroundVisited=223,208,251
+ForegroundVisited=196,164,255
 
 [Colors:Complementary]
 BackgroundAlternate=31,33,48
@@ -49,9 +49,9 @@ ForegroundInactive=154,165,206
 ForegroundLink=187,154,247
 ForegroundNegative=247,118,142
 ForegroundNeutral=158,206,106
-ForegroundNormal=207,221,252
+ForegroundNormal=138,175,255
 ForegroundPositive=158,206,106
-ForegroundVisited=223,208,251
+ForegroundVisited=196,164,255
 
 [Colors:Header]
 BackgroundAlternate=26,27,38
@@ -65,7 +65,7 @@ ForegroundNegative=247,118,142
 ForegroundNeutral=158,206,106
 ForegroundNormal=192,202,245
 ForegroundPositive=158,206,106
-ForegroundVisited=223,208,251
+ForegroundVisited=196,164,255
 
 [Colors:Header][Inactive]
 BackgroundAlternate=36,40,59
@@ -79,7 +79,7 @@ ForegroundNegative=247,118,142
 ForegroundNeutral=158,206,106
 ForegroundNormal=192,202,245
 ForegroundPositive=158,206,106
-ForegroundVisited=223,208,251
+ForegroundVisited=196,164,255
 
 [Colors:Selection]
 BackgroundAlternate=31,33,48
@@ -89,11 +89,11 @@ DecorationHover=122,162,247
 ForegroundActive=22,22,30
 ForegroundInactive=154,165,206
 ForegroundLink=187,154,247
-ForegroundNegative=187,0,35
-ForegroundNeutral=68,110,23
+ForegroundNegative=92,54,69
+ForegroundNeutral=65,80,58
 ForegroundNormal=22,22,30
-ForegroundPositive=68,110,23
-ForegroundVisited=223,208,251
+ForegroundPositive=65,80,58
+ForegroundVisited=196,164,255
 
 [Colors:Tooltip]
 BackgroundAlternate=26,27,38
@@ -107,12 +107,12 @@ ForegroundNegative=247,118,142
 ForegroundNeutral=158,206,106
 ForegroundNormal=192,202,245
 ForegroundPositive=158,206,106
-ForegroundVisited=223,208,251
+ForegroundVisited=196,164,255
 
 [Colors:View]
 BackgroundAlternate=36,40,59
 BackgroundNormal=26,27,38
-DecorationFocus=207,221,252
+DecorationFocus=138,175,255
 DecorationHover=22,22,30
 ForegroundActive=122,162,247
 ForegroundInactive=154,165,206
@@ -121,10 +121,10 @@ ForegroundNegative=247,118,142
 ForegroundNeutral=158,206,106
 ForegroundNormal=192,202,245
 ForegroundPositive=158,206,106
-ForegroundVisited=223,208,251
+ForegroundVisited=196,164,255
 
 [Colors:Window]
-BackgroundAlternate=0,61,191
+BackgroundAlternate=54,67,100
 BackgroundNormal=36,40,59
 DecorationFocus=122,162,247
 DecorationHover=122,162,247
@@ -135,12 +135,12 @@ ForegroundNegative=247,118,142
 ForegroundNeutral=158,206,106
 ForegroundNormal=192,202,245
 ForegroundPositive=158,206,106
-ForegroundVisited=223,208,251
+ForegroundVisited=196,164,255
 
 [WM]
-activeBackground=0,61,191
-activeBlend=207,221,252
-activeForeground=207,221,252
+activeBackground=54,67,100
+activeBlend=138,175,255
+activeForeground=138,175,255
 inactiveBackground=26,27,38
 inactiveBlend=154,165,206
 inactiveForeground=154,165,206
